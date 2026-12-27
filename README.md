@@ -378,6 +378,7 @@
 | [3501-maximize-active-section-with-trade-ii](https://github.com/thenamerahulkr/LeetCode/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/thenamerahulkr/LeetCode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/thenamerahulkr/LeetCode/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3894-traffic-signal-color](https://github.com/thenamerahulkr/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -623,6 +624,7 @@
 | [2551-apply-operations-to-an-array](https://github.com/thenamerahulkr/LeetCode/tree/master/2551-apply-operations-to-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/thenamerahulkr/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/thenamerahulkr/LeetCode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
+| [3894-traffic-signal-color](https://github.com/thenamerahulkr/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -657,6 +659,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/thenamerahulkr/LeetCode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3870-count-commas-in-range](https://github.com/thenamerahulkr/LeetCode/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/thenamerahulkr/LeetCode/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/thenamerahulkr/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
